@@ -1,0 +1,54 @@
+  nav,footer{
+      width:100%;
+height:30px;
+      background-color:lightgreen;
+      display:flex;
+      align-items:center;
+      padding:15px;
+      border-radius:5px;
+    }
+    ul{
+      display:flex;
+      list-style:none;
+      gap:40px;
+    }
+    header{
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      display:flex;
+      background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_h1M17hl2ywGPFpH0iZPbuH8l7aFsqh1NCK9KQsYwdQ&s=10");
+width:600px;
+height:280px;
+      gap:20px;
+    }
+    img{
+      width:150px;
+      height:150px;
+    }
+    main{  
+      margin-top:10px;    
+width:100%;
+      height:370px;
+      gap:10px;
+      margin-bottom:10px;   
+    }
+    .cards{
+      display:flex;
+      gap:20px;
+      
+    }
+    .card{
+      border:2px solid black;
+      padding:5px;
+      text-align:center;
+    }
+    button{
+      width:100px;
+      height:40px;
+      border-radius: 10px;
+    }
+    input{
+      width:100px;
+      height:30px;
+    }
